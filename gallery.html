@@ -224,11 +224,16 @@
       transition: var(--transition);
     }
 
-    .logo-svg {
+    .logo-img {
       width: 100%;
       height: auto;
       display: block;
       filter: drop-shadow(0 0 12px rgba(212, 175, 55, 0.25));
+      transition: var(--transition);
+    }
+
+    .logo:hover .logo-img {
+      filter: drop-shadow(0 0 20px rgba(212, 175, 55, 0.6));
     }
 
     .main-nav {
@@ -747,15 +752,7 @@
   <header class="site-header" id="siteHeader">
     <div class="header-inner">
       <a href="index.html" class="logo" aria-label="AfroBite Royale Home">
-        <svg class="logo-svg" viewBox="0 0 1000 350" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <text x="80" y="240" font-family="'Playfair Display', serif" font-weight="800" font-size="180" fill="url(#logoGold)">AFR</text>
-          <g transform="translate(500, 170)">
-            <circle cx="0" cy="0" r="65" stroke="url(#logoGold)" stroke-width="18" fill="none"/>
-            <path d="M -15 -25 C -5 -35 10 -35 15 -20 C 18 -10 25 0 22 15 C 18 25 12 35 8 45 C 4 55 0 50 -5 40 C -10 30 -15 20 -22 10 C -28 0 -25 -15 -15 -25 Z" fill="url(#logoGold)"/>
-          </g>
-          <text x="580" y="240" font-family="'Playfair Display', serif" font-weight="800" font-size="180" fill="url(#logoOrange)">BITE</text>
-          <path d="M 100 280 Q 450 370 880 260 Q 550 320 100 280 Z" fill="url(#logoSwoosh)"/>
-        </svg>
+        <img src="logo.png" alt="AfroBite Royale Logo" class="logo-img" />
       </a>
 
       <nav class="main-nav">
@@ -840,15 +837,7 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <a href="index.html" class="logo">
-            <svg class="logo-svg" viewBox="0 0 1000 350" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <text x="80" y="240" font-family="'Playfair Display', serif" font-weight="800" font-size="180" fill="url(#logoGold)">AFR</text>
-              <g transform="translate(500, 170)">
-                <circle cx="0" cy="0" r="65" stroke="url(#logoGold)" stroke-width="18" fill="none"/>
-                <path d="M -15 -25 C -5 -35 10 -35 15 -20 C 18 -10 25 0 22 15 C 18 25 12 35 8 45 C 4 55 0 50 -5 40 C -10 30 -15 20 -22 10 C -28 0 -25 -15 -15 -25 Z" fill="url(#logoGold)"/>
-              </g>
-              <text x="580" y="240" font-family="'Playfair Display', serif" font-weight="800" font-size="180" fill="url(#logoOrange)">BITE</text>
-              <path d="M 100 280 Q 450 370 880 260 Q 550 320 100 280 Z" fill="url(#logoSwoosh)"/>
-            </svg>
+            <img src="logo.png" alt="AfroBite Royale Logo" class="logo-img" />
           </a>
           <p>A Taste of Africa, A Touch of Luxury. Five-star Nigerian cuisine, served with heritage and heart.</p>
           <div class="footer-socials">
